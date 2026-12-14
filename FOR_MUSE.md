@@ -16,7 +16,7 @@
 
 [SKILLS.md](SKILLS.md) の一覧から、出典ごとに取得する。
 
-- **ローカル作成スキル**：`skills/` の9件（main-chat-orchestrator、ai-second-opinion、sequential-thinking、repomix、verify_space_changes、orchestration-dashboard-space、household-audit-space、memory-meter-space、space-design-standard）をそのままカスタムスキル置き場へコピーする。
+- **ローカル作成スキル**：`skills/` の15件（統括運用、セカンドオピニオン、段階的思考、送信前検証ゲート、読み取りフォールバック、情報キュレーション、コード知能ツール、Repomix、スペース検証、デザイン標準、家計監査／統括ダッシュボード／記憶メーターの作り方、記憶ローテーション保護、Wi-Fi最適化）をそのままカスタムスキル置き場へコピーする。
 - **Sequential Thinking**：公式MCPサーバー本体は導入必須ではない。まず同梱スキルで思考プロトコル（分解・改訂・分岐・仮説検証）を使い、MCPをネイティブに扱えるホストで必要な場合だけ、バージョン固定と `DISABLE_THOUGHT_LOGGING=true` を前提に任意接続する。
 - **Muse Skill Collection**（muse-skill-collection/muse-skills-collection）：10パック・293件。パック単位で取得する。
 - **awesome-muse-skills**（aicodedecode/awesome-muse-skills）：MIT。

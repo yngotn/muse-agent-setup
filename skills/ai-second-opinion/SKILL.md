@@ -1,3 +1,8 @@
+---
+name: ai-second-opinion
+description: AI Second Opinion: use another AI model as a reviewer for Muse's work at no cost, instead of the user relaying prompts between AIs by hand.
+---
+
 # AI Second Opinion
 
 Use another AI model as a reviewer for Muse's work, at no cost, instead of the user relaying prompts between AIs by hand.

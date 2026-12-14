@@ -1,3 +1,8 @@
+---
+name: verify_space_changes
+description: Verify Muse Spaces in rendered form before reporting creation, redesign, or bulk edits complete.
+---
+
 # Verify Space Changes
 
 ## Set the verification scope
